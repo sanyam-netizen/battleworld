@@ -2,7 +2,7 @@
 
 **A marble and gold world that assembles itself, piece by piece.**
 
-![Preview](preview-v2.gif)
+![Preview](preview.gif)
 
 Built in Blender, inspired by the credit sequence of *Avengers: Doomsday*.
 
